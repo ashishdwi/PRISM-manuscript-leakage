@@ -9,7 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-12-29
 license: MIT
-repository-code: "https://github.com/YOUR-USERNAME/PRISM-manuscript-leakage"
+repository-code: "https://github.com/ashishdwi/PRISM-manuscript-leakage"
 keywords:
   - peer review
   - confidentiality
