@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "PRISM: code and data for privacy-preserving detection and accountability of confidential manuscript leakage through generative AI platforms"
+title: "PRISM: code and data for Privacy-Aware detection and accountability of confidential manuscript leakage through generative AI platforms"
 authors:
   - family-names: Dwivedi
     given-names: Ashish Kumar
