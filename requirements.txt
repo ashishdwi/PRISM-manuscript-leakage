@@ -1,0 +1,14 @@
+# E1, E5 and analysis (CPU)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+# Data download and marking (E2)
+requests>=2.31
+PyMuPDF>=1.23
+rapidfuzz>=3.0
+# Language models (E2 perplexity, E3, E4; GPU recommended)
+torch>=2.1
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43

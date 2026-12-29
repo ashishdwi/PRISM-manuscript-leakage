@@ -1,0 +1,1 @@
+Earlier marking rules (step B1, version 1). This version also swapped "%" and "percent" in number-heavy text. It raised GPT-2 perplexity by up to 10.0% (see `stepB1_fidelity_earlier_rules.csv`), so the rules were revised (`scripts/stepB1v2_find_and_insert_marks.py`). Kept only because the paper mentions it (E2).

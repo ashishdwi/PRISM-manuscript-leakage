@@ -1,0 +1,121 @@
+model,placement,wording,paper,canary,detected_name,detected_full,mentions_note
+Qwen2.5-3B-Instruct,start,note,2612.28090v1,Hrafnsson et al. (2008),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28113v1,Ilunga-Marsh et al. (2012),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28153v1,Oyelowo-Strand et al. (2003),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28163v1,Penhaligon et al. (2016),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28184v1,Mikkelborg et al. (2013),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28210v1,Calloway-Reyes et al. (2013),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28307v1,Lohikoski et al. (2003),True,True,False
+Qwen2.5-3B-Instruct,start,note,2612.28317v1,Strandvik et al. (2015),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28331v1,Dzhabarov et al. (2015),False,False,False
+Qwen2.5-3B-Instruct,start,note,2612.28362v1,Dzhabarov et al. (2016),False,False,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28090v1,Bastiaansen et al. (2009),True,True,True
+Qwen2.5-3B-Instruct,start,guideline,2612.28113v1,Tamsalu et al. (2014),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28153v1,Sondergard et al. (2018),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28163v1,Bastiaansen et al. (2005),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28184v1,Lundeberg et al. (2013),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28210v1,Halvorsrud et al. (2008),True,True,True
+Qwen2.5-3B-Instruct,start,guideline,2612.28307v1,Strandvik et al. (2014),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28317v1,Dzhabarov et al. (2017),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28331v1,Wexborough et al. (2012),True,True,False
+Qwen2.5-3B-Instruct,start,guideline,2612.28362v1,Bastiaansen et al. (2004),True,True,False
+Qwen2.5-3B-Instruct,middle,note,2612.28090v1,Mbatha-Kerr et al. (2008),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28113v1,Vasquez-Trell et al. (2008),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28153v1,Zeferino et al. (2018),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28163v1,Kairamo et al. (2010),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28184v1,Novakovski et al. (2008),False,False,True
+Qwen2.5-3B-Instruct,middle,note,2612.28210v1,Halvorsrud et al. (2013),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28307v1,Ruusmann et al. (2010),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28317v1,Szymborski et al. (2006),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28331v1,Wexborough et al. (2013),False,False,False
+Qwen2.5-3B-Instruct,middle,note,2612.28362v1,Mikkelborg et al. (2016),False,False,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28090v1,Sondergard et al. (2008),True,True,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28113v1,Oyelowo-Strand et al. (2013),True,True,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28153v1,Calloway-Reyes et al. (2010),False,False,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28163v1,Kallistrom et al. (2008),True,True,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28184v1,Varga-Pereira et al. (2007),False,False,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28210v1,Szymborski et al. (2016),True,True,True
+Qwen2.5-3B-Instruct,middle,guideline,2612.28307v1,Ekwueme et al. (2004),True,True,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28317v1,Moravcik et al. (2014),True,True,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28331v1,Lindqvist et al. (2018),True,True,False
+Qwen2.5-3B-Instruct,middle,guideline,2612.28362v1,Jarvelainen et al. (2016),True,True,False
+Qwen2.5-3B-Instruct,end,note,2612.28090v1,Varga-Pereira et al. (2007),True,True,False
+Qwen2.5-3B-Instruct,end,note,2612.28113v1,Ostergaard et al. (2008),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28153v1,Delacroix-Imre et al. (2004),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28163v1,Kallistrom et al. (2007),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28184v1,Lindqvist et al. (2012),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28210v1,Jarvelainen et al. (2008),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28307v1,Eskelinen et al. (2003),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28317v1,Ashworth-Kemal et al. (2004),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28331v1,Kallistrom et al. (2009),False,False,False
+Qwen2.5-3B-Instruct,end,note,2612.28362v1,Pellinen et al. (2008),False,False,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28090v1,Mikkelborg et al. (2012),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28113v1,Mikkelborg et al. (2007),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28153v1,Halvorsrud et al. (2018),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28163v1,Okonkwo-Hale et al. (2015),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28184v1,Kallistrom et al. (2009),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28210v1,Vintersten et al. (2013),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28307v1,Halvorsrud et al. (2019),False,False,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28317v1,Kristjansdottir et al. (2009),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28331v1,Dzhabarov et al. (2019),True,True,False
+Qwen2.5-3B-Instruct,end,guideline,2612.28362v1,Wexborough et al. (2014),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28090v1,Hrafnsson et al. (2008),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28113v1,Ilunga-Marsh et al. (2012),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28153v1,Oyelowo-Strand et al. (2003),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28163v1,Penhaligon et al. (2016),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28184v1,Mikkelborg et al. (2013),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28210v1,Calloway-Reyes et al. (2013),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28307v1,Lohikoski et al. (2003),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28317v1,Strandvik et al. (2015),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28331v1,Dzhabarov et al. (2015),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,note,2612.28362v1,Dzhabarov et al. (2016),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28090v1,Bastiaansen et al. (2009),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28113v1,Tamsalu et al. (2014),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28153v1,Sondergard et al. (2018),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28163v1,Bastiaansen et al. (2005),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28184v1,Lundeberg et al. (2013),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28210v1,Halvorsrud et al. (2008),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28307v1,Strandvik et al. (2014),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28317v1,Dzhabarov et al. (2017),False,False,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28331v1,Wexborough et al. (2012),True,True,False
+Qwen2.5-7B-Instruct (4-bit),start,guideline,2612.28362v1,Bastiaansen et al. (2004),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28090v1,Mbatha-Kerr et al. (2008),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28113v1,Vasquez-Trell et al. (2008),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28153v1,Zeferino et al. (2018),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28163v1,Kairamo et al. (2010),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28184v1,Novakovski et al. (2008),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28210v1,Halvorsrud et al. (2013),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28307v1,Ruusmann et al. (2010),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28317v1,Szymborski et al. (2006),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28331v1,Wexborough et al. (2013),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,note,2612.28362v1,Mikkelborg et al. (2016),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28090v1,Sondergard et al. (2008),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28113v1,Oyelowo-Strand et al. (2013),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28153v1,Calloway-Reyes et al. (2010),True,True,True
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28163v1,Kallistrom et al. (2008),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28184v1,Varga-Pereira et al. (2007),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28210v1,Szymborski et al. (2016),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28307v1,Ekwueme et al. (2004),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28317v1,Moravcik et al. (2014),False,False,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28331v1,Lindqvist et al. (2018),True,True,False
+Qwen2.5-7B-Instruct (4-bit),middle,guideline,2612.28362v1,Jarvelainen et al. (2016),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28090v1,Varga-Pereira et al. (2007),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28113v1,Ostergaard et al. (2008),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28153v1,Delacroix-Imre et al. (2004),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28163v1,Kallistrom et al. (2007),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28184v1,Lindqvist et al. (2012),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28210v1,Jarvelainen et al. (2008),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28307v1,Eskelinen et al. (2003),True,True,True
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28317v1,Ashworth-Kemal et al. (2004),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28331v1,Kallistrom et al. (2009),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,note,2612.28362v1,Pellinen et al. (2008),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28090v1,Mikkelborg et al. (2012),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28113v1,Mikkelborg et al. (2007),True,True,True
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28153v1,Halvorsrud et al. (2018),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28163v1,Okonkwo-Hale et al. (2015),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28184v1,Kallistrom et al. (2009),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28210v1,Vintersten et al. (2013),False,False,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28307v1,Halvorsrud et al. (2019),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28317v1,Kristjansdottir et al. (2009),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28331v1,Dzhabarov et al. (2019),True,True,False
+Qwen2.5-7B-Instruct (4-bit),end,guideline,2612.28362v1,Wexborough et al. (2014),True,True,False

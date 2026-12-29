@@ -1,0 +1,51 @@
+arxiv_id,title,published,pdf
+2612.30022v1,Short Non-Interactive Proofs for Time-Space Computations,2026-12-18,papers/2612.30022v1.pdf
+2612.29983v1,"Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",2026-12-18,papers/2612.29983v1.pdf
+2612.29935v1,Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage,2026-12-18,papers/2612.29935v1.pdf
+2612.29904v1,AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents,2026-12-18,papers/2612.29904v1.pdf
+2612.29891v1,Precision and Query Complexity in Approximate Verification,2026-12-18,papers/2612.29891v1.pdf
+2612.29847v1,Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models,2026-12-18,papers/2612.29847v1.pdf
+2612.29811v1,Encrypted Top-p Sampling: An Output-Distribution Audit and a CKKS Threshold Sampler,2026-12-18,papers/2612.29811v1.pdf
+2612.29798v1,Can a Callee Still Detect an AI Caller's Watermark? Speech Watermarks Through Telephony Codecs,2026-12-17,papers/2612.29798v1.pdf
+2612.29739v1,"Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",2026-12-17,papers/2612.29739v1.pdf
+2612.29727v1,Defense Against Latent Adversarial Behaviors In Open-Weight LLMs,2026-12-17,papers/2612.29727v1.pdf
+2612.29723v1,Measuring and Mitigating Chain-of-Thought Forgery,2026-12-17,papers/2612.29723v1.pdf
+2612.29714v1,Delay-Based Detection of Covert Detours for Network Path Validation,2026-12-17,papers/2612.29714v1.pdf
+2612.29711v1,ACS-Boot: Efficient Randomized Smoothing for Robustness Certification on Resource-Constrained Edge Devices,2026-12-17,papers/2612.29711v1.pdf
+2612.29683v1,When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving,2026-12-17,papers/2612.29683v1.pdf
+2612.29679v1,RYA: Doubly Oblivious Distributed Data Analytics,2026-12-17,papers/2612.29679v1.pdf
+2612.29678v1,Continuous Select-and-Prune Incremental Learning for Encrypted Traffic Classification in Distributed SDN Networks,2026-12-17,papers/2612.29678v1.pdf
+2612.29676v1,"Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases",2026-12-17,papers/2612.29676v1.pdf
+2612.29654v1,"Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",2026-12-17,papers/2612.29654v1.pdf
+2612.29582v1,MultiProbe: A family-centric multi-role active probing approach for IoT C2 server detection,2026-12-17,papers/2612.29582v1.pdf
+2612.29563v1,SNARKUNSAT: Verifiable UNSAT at Scale,2026-12-17,papers/2612.29563v1.pdf
+2612.29372v1,Entropy-Weighted Window Coverage for Auditing Language Model Watermarks,2026-12-17,papers/2612.29372v1.pdf
+2612.29325v1,Negotiation-Based Attacks on Language Model Agents,2026-12-17,papers/2612.29325v1.pdf
+2612.29300v1,"Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",2026-12-17,papers/2612.29300v1.pdf
+2612.29270v1,Privacy-Preserving Stream Joins,2026-12-17,papers/2612.29270v1.pdf
+2612.29134v1,Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation,2026-12-17,papers/2612.29134v1.pdf
+2612.29095v1,Playing with Fire: A Systematic Study of Infrastructure-as-Code Security and its Ecosystem,2026-12-17,papers/2612.29095v1.pdf
+2612.29076v1,Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection,2026-12-17,papers/2612.29076v1.pdf
+2612.29063v1,CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis,2026-12-17,papers/2612.29063v1.pdf
+2612.28960v1,"Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity News Articles with LLM-Extracted Named Entities",2026-12-17,papers/2612.28960v1.pdf
+2612.28856v1,ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models,2026-12-17,papers/2612.28856v1.pdf
+2612.28787v1,Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M,2026-12-17,papers/2612.28787v1.pdf
+2612.28785v1,UCFX: Effects and Handlers for Universal Composability,2026-12-17,papers/2612.28785v1.pdf
+2612.28778v1,"Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",2026-12-17,papers/2612.28778v1.pdf
+2612.28757v1,VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency,2026-12-17,papers/2612.28757v1.pdf
+2612.28701v1,SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning,2026-12-17,papers/2612.28701v1.pdf
+2612.29902v1,CloudCover: Enforcement of Multi-Hop Network Connections in Microservice Deployments,2026-12-17,papers/2612.29902v1.pdf
+2612.28644v1,MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge,2026-12-17,papers/2612.28644v1.pdf
+2612.28569v1,CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents,2026-12-17,papers/2612.28569v1.pdf
+2612.28412v1,"Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",2026-12-17,papers/2612.28412v1.pdf
+2612.28407v1,A McEliece cryptosystem supported by non-linear skew polynomials,2026-12-17,papers/2612.28407v1.pdf
+2612.28362v1,Hidden Malicious Behaviors in Intent-to-Transaction Agents,2026-12-17,papers/2612.28362v1.pdf
+2612.28331v1,Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning,2026-12-17,papers/2612.28331v1.pdf
+2612.28317v1,SoK: The Role of Metadata Recovery for Stripped Monolithic Firmware,2026-12-17,papers/2612.28317v1.pdf
+2612.28307v1,Improved Consistent Release of Hierarchical Counts,2026-12-17,papers/2612.28307v1.pdf
+2612.28210v1,Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core,2026-12-17,papers/2612.28210v1.pdf
+2612.28184v1,IT-RAP: Image Transformation-Robust Adversarial Perturbation for Deepfake Defense Through Reinforcement Learning,2026-12-17,papers/2612.28184v1.pdf
+2612.28163v1,BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge,2026-12-17,papers/2612.28163v1.pdf
+2612.28153v1,LLM-Based Automated Penetration Testing,2026-12-17,papers/2612.28153v1.pdf
+2612.28113v1,A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions,2026-12-17,papers/2612.28113v1.pdf
+2612.28090v1,Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing,2026-12-17,papers/2612.28090v1.pdf
