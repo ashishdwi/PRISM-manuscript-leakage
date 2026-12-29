@@ -77,7 +77,7 @@ No paper was uploaded to a commercial AI service. All models ran locally in note
 
 ## Generative AI use
 
-Claude (Anthropic) helped design the experiments, write this code and draft the manuscript. The author ran every experiment and checked every reported number against the files in `results/`. The Qwen2.5 and GPT-2 models are objects of study, not authoring tools.
+Claude (Anthropic) helped design the experiments, write this code. The author ran every experiment and checked every reported number against the files in `results/`. The Qwen2.5 and GPT-2 models are objects of study, not authoring tools.
 
 ## Citation
 
