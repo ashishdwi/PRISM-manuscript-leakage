@@ -18,7 +18,7 @@ cols={1:"#257de0",2:"#f47230",3:"#00b894",5:"#f2a600"}
 marks={1:"o",2:"s",3:"^",5:"D"}
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":9})
 fig,axes=plt.subplots(1,2,figsize=(7.2,3.1),sharey=True)
-for ax,e,title in zip(axes,[0.0,0.3],["(a) No paraphrasing","(b) 30% of marks erased"]):
+for ax,e,title in zip(axes,[0.0,0.3],["(a) No erasure","(b) 30% of marks erased"]):
     ax.axhline(0.95,color="#999999",lw=1,ls=(0,(4,3)),zorder=1)
     for c in [1,2,3,5]:
         s=w[(w.coalition_c==c)&(w.erase_rate==e)]
