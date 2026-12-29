@@ -1,8 +1,8 @@
-# PRISM: Privacy-Preserving Detection and Accountability of Confidential Manuscript Leakage through Generative AI Platforms
+# PRISM: Privacy-Aware Detection and Accountability of Confidential Manuscript Leakage through Generative AI Platforms
 
 This repository has the code, data and results for the paper:
 
-> Dwivedi, A. K. (2027). Privacy-preserving detection and accountability of confidential manuscript leakage through generative AI platforms. *Journal of the Association for Information Science and Technology* (under review).
+> Dwivedi, A. K. (2027). Privacy-Aware detection and accountability of confidential manuscript leakage through generative AI platforms. *Journal of the Association for Information Science and Technology* (under review).
 
 PRISM gives each reviewer's copy of a manuscript its own hidden marks:
 - word swaps (for example "Furthermore," or "Moreover,"),
